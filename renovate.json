@@ -1,4 +1,6 @@
 {
+    "schedule": ["* 0-5 * * 1"],
+    "minimumReleaseAge": "30 days",
     "$schema": "https://docs.renovatebot.com/renovate-schema.json",
     "automerge": false,
     "automergeType": "pr",
