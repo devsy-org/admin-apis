@@ -27,3 +27,4 @@ jobs:
         run: gh pr merge --auto --squash ${{ fromJSON(steps.release.outputs.pr).number }}
         env:
           GH_TOKEN: ${{ steps.app-token.outputs.token }}
+          GH_REPO: ${{ github.repository }}
